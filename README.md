@@ -61,9 +61,12 @@ gestão de empresas, atendimento pelo WhatsApp, visão computacional e aplicativ
 
 ### Outros projetos
 
+Sistema de gestão, Jurinha e câmeras trabalham juntos na oficina. Como tudo se conecta está no [Ecossistema Jura](https://github.com/oJoaoLucas/ecossistema-jura).
+
 <table>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://github.com/oJoaoLucas/ecossistema-jura"><img src="assets/sistema-jura.webp" alt="Sistema de gestão do Jura" /></a>
       <h4>Jura Auto Center — sistema de gestão</h4>
       Sistema próprio da oficina, em uso desde novembro de 2026 no lugar do ERP antigo: OS, orçamento, estoque,
       clientes, caixa e relatórios. Mais de 18 mil OS migradas, NF-e e NFS-e Nacional emitidas pelo próprio sistema,
@@ -71,28 +74,31 @@ gestão de empresas, atendimento pelo WhatsApp, visão computacional e aplicativ
       servidor MCP só de leitura pra consultar com IA e mais de 750 testes automatizados.
       <br/><br/>
       <code>Next.js</code> <code>TypeScript</code> <code>Supabase</code> <code>Realtime</code> <code>Vercel</code> <code>MCP</code>
-      <br/><sub>repositório privado</sub>
+      <br/><sub>código privado · <a href="https://github.com/oJoaoLucas/ecossistema-jura">ecossistema-jura</a></sub>
     </td>
     <td width="50%" valign="top">
+      <a href="https://github.com/oJoaoLucas/ecossistema-jura"><img src="assets/jurinha.webp" alt="Fluxo do Jurinha no n8n" /></a>
       <h4>Jurinha — atendimento no WhatsApp</h4>
       Bot de triagem no número oficial da oficina: entende texto, áudio, foto e PDF, coleta os dados do cliente e passa
       pra equipe, sem nunca passar preço. Manda sozinho os lembretes de retorno de manutenção, com fila renovada toda
       semana. Cada mudança é conferida contra 300 conversas reais antes de ir pro ar.
       <br/><br/>
       <code>Evolution API</code> <code>n8n</code> <code>Claude API</code> <code>Supabase</code> <code>Redis</code> <code>Docker</code>
-      <br/><sub>repositório privado</sub>
+      <br/><sub>código privado · <a href="https://github.com/oJoaoLucas/ecossistema-jura">ecossistema-jura</a></sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://github.com/oJoaoLucas/ecossistema-jura"><img src="assets/cameras-jura.webp" alt="Programa das câmeras identificando os carros" /></a>
       <h4>Elevadores com câmera e IA</h4>
       Lê o vídeo do DVR da oficina, identifica se cada elevador está ocupado e qual é o carro, e atualiza o sistema
       sozinho. Um banco de fotos local aprende com cada correção da equipe e reduz o uso da IA paga.
       <br/><br/>
       <code>Python</code> <code>RTSP/ffmpeg</code> <code>Claude API</code> <code>DINOv2</code>
-      <br/><sub>repositório privado</sub>
+      <br/><sub>código privado · <a href="https://github.com/oJoaoLucas/ecossistema-jura">ecossistema-jura</a></sub>
     </td>
     <td width="50%" valign="top">
+      <a href="https://voleititansararas.com.br"><img src="assets/titans.webp" alt="Site do Titans Araras" /></a>
       <h4>Titans Araras</h4>
       Gestão do time de vôlei: atletas, chamada, mensalidades, relatórios e inscrição online, com atualização em tempo
       real e exportação em CSV, Excel e PDF.
