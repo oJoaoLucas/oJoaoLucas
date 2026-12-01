@@ -98,13 +98,13 @@ Sistema de gestão, Jurinha e câmeras trabalham juntos na oficina. Como tudo se
       <br/><sub>código privado · <a href="https://github.com/oJoaoLucas/ecossistema-jura">ecossistema-jura</a></sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://voleititansararas.com.br"><img src="assets/titans.webp" alt="Site do Titans Araras" /></a>
+      <a href="https://github.com/oJoaoLucas/volei-titans"><img src="assets/titans.webp" alt="Site do Titans Araras" /></a>
       <h4>Titans Araras</h4>
       Gestão do time de vôlei: atletas, chamada, mensalidades, relatórios e inscrição online, com atualização em tempo
       real e exportação em CSV, Excel e PDF.
       <br/><br/>
       <code>Next.js</code> <code>TypeScript</code> <code>shadcn/ui</code> <code>Supabase</code>
-      <br/><a href="https://voleititansararas.com.br">voleititansararas.com.br</a>
+      <br/><a href="https://voleititansararas.com.br">voleititansararas.com.br</a> · <a href="https://github.com/oJoaoLucas/volei-titans">repositório</a>
     </td>
   </tr>
   <tr>
