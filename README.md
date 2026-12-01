@@ -109,13 +109,14 @@ Sistema de gestão, Jurinha e câmeras trabalham juntos na oficina. Como tudo se
   </tr>
   <tr>
     <td colspan="2" valign="top">
+      <a href="https://github.com/oJoaoLucas/app-casal-ap31"><img src="assets/app-casal.webp" alt="Agenda do app do casal" /></a>
       <h4>App de organização da vida em casal</h4>
       Agenda compartilhada, recados, treinos, finanças com divisão proporcional e metas, tarefas da casa, receitas e
       lista de mercado, viagens e listas de filmes e séries, com os módulos ligados entre si. Instalável no celular, com
       login por biometria, notificações push, tarefas agendadas e integração com o Home Assistant.
       <br/><br/>
       <code>React</code> <code>Vite (PWA)</code> <code>Node.js</code> <code>Supabase</code> <code>pg_cron</code> <code>WebAuthn</code> <code>Web Push</code>
-      <br/><sub>repositório privado</sub>
+      <br/><sub>código privado · <a href="https://github.com/oJoaoLucas/app-casal-ap31">app-casal-ap31</a></sub>
     </td>
   </tr>
 </table>
