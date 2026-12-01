@@ -1,52 +1,123 @@
-## João Lucas Lima
+<div align="center">
 
-Sistemas de Informação (FHO) · Gerente Comercial no Jura Auto Center · Araras, SP
+# João Lucas Lima
 
-Desenvolvo sistemas web, automações e soluções com IA aplicados a operações reais: gestão de empresas, atendimento pelo WhatsApp, visão computacional e aplicativos de uso diário.
+**Sistemas de Informação (FHO) · Gerente Comercial no Jura Auto Center · Araras, SP**
+
+Desenvolvo sistemas web, automações e soluções com IA aplicados a operações reais:<br/>
+gestão de empresas, atendimento pelo WhatsApp, visão computacional e aplicativos de uso diário.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-ojoaolucas0-0a66c2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ojoaolucas0/) [![E-mail](https://img.shields.io/badge/E--mail-joao.lucas.limax%40gmail.com-c71610?logo=gmail&logoColor=white)](mailto:joao.lucas.limax@gmail.com)
+
+</div>
+
+---
 
 ### Tecnologias
 
-| | |
-|---|---|
-| Linguagens | TypeScript, JavaScript, Python, SQL |
-| Front-end | Next.js, React, Tailwind CSS, Vite |
-| Back-end e dados | Node.js, Supabase, PostgreSQL, Redis |
-| IA e automação | Claude API, OpenAI API, n8n, Evolution API (WhatsApp), visão computacional |
-| Infraestrutura | Vercel, Cloudflare Pages, Docker (servidor próprio), Raspberry Pi, Git |
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts,js,python,react,nextjs,tailwind,vite,nodejs,supabase,postgres,redis,docker,raspberrypi,vercel,cloudflare,git&perline=8" alt="TypeScript, JavaScript, Python, React, Next.js, Tailwind, Vite, Node.js, Supabase, PostgreSQL, Redis, Docker, Raspberry Pi, Vercel, Cloudflare, Git" />
+</p>
 
-### Projetos
+<p align="center">
+  <img src="https://img.shields.io/badge/Claude%20API-d97757?logo=anthropic&logoColor=white" alt="Claude API" />
+  <img src="https://img.shields.io/badge/OpenAI%20API-412991?logo=openai&logoColor=white" alt="OpenAI API" />
+  <img src="https://img.shields.io/badge/n8n-ea4b71?logo=n8n&logoColor=white" alt="n8n" />
+  <img src="https://img.shields.io/badge/Evolution%20API-WhatsApp-25d366?logo=whatsapp&logoColor=white" alt="Evolution API" />
+  <img src="https://img.shields.io/badge/Vis%C3%A3o%20computacional-555?logo=opencv&logoColor=white" alt="Visão computacional" />
+  <img src="https://img.shields.io/badge/MCP-111?logo=modelcontextprotocol&logoColor=white" alt="MCP" />
+</p>
 
-**Jura Auto Center — sistema de gestão**\
-Sistema próprio da oficina, em uso desde novembro de 2026 no lugar do ERP antigo: ordem de serviço, orçamento, estoque, clientes, caixa e relatórios. Migração de mais de 18 mil ordens de serviço do sistema anterior, NF-e e NFS-e Nacional emitidas pelo próprio sistema, conferência automática das vendas da maquininha pela API da Rede, versão pensada pra celular e iPad, painel em tempo real na TV da oficina, servidor MCP só de leitura pra consultar o sistema com IA e mais de 750 testes automatizados.\
-Next.js · TypeScript · Supabase (PostgreSQL, RLS, Realtime) · Vercel · MCP · Raspberry Pi
+---
 
-**Jura Auto Center — atendimento no WhatsApp (Jurinha)**\
-Bot de triagem no número oficial da oficina: entende texto, áudio, foto e PDF, agrupa mensagens em sequência, coleta os dados do cliente e passa o atendimento para a equipe, sem nunca passar preço. Também manda sozinho os lembretes de retorno de manutenção, com fila renovada toda semana e regras pra proteger o número. Cada mudança é conferida contra 300 conversas reais antes de ir pro ar, e a recepção recebe alerta quando o bot para.\
-Evolution API · n8n · Claude API · OpenAI API · Supabase · Redis · Docker
+### Em destaque
 
-**Jura Auto Center — elevadores com câmera e IA**\
-Lê o vídeo do DVR da oficina, identifica se cada elevador está ocupado e qual é o carro, e atualiza o sistema sozinho. Um banco de fotos local aprende com cada correção da equipe e reduz o uso da IA paga.\
-Python · RTSP/ffmpeg · Claude API · DINOv2 (embeddings em GPU) · API REST no sistema de gestão
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/oJoaoLucas/sitejuraautocenter"><img src="assets/jura-site.webp" alt="Site do Jura Auto Center" /></a>
+      <h3>Jura Auto Center — site</h3>
+      Site estático com uma página por serviço, SEO local e orçamento de pneu que abre o WhatsApp com a mensagem pronta.
+      Troca de visual sozinho pela data: Black November, revisão de fim de ano no Natal, Ano Novo e volta das férias.
+      <br/><br/>
+      <code>Next.js</code> <code>React</code> <code>TypeScript</code> <code>Tailwind</code> <code>Cloudflare Pages</code>
+      <br/><br/>
+      <a href="https://juraautocenter.com.br">juraautocenter.com.br</a> · <a href="https://github.com/oJoaoLucas/sitejuraautocenter">repositório</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/oJoaoLucas/moedin-ia"><img src="assets/moedin-ia.webp" alt="Moedin.IA" /></a>
+      <h3>Moedin.IA</h3>
+      Assistente financeiro pessoal: o gasto vai pelo WhatsApp em texto, áudio ou foto do comprovante, a IA organiza
+      e o mês aparece num painel web. TCC desenvolvido em equipe.
+      <br/><br/>
+      <code>Next.js</code> <code>Supabase</code> <code>n8n</code> <code>Evolution API</code> <code>Claude API</code> <code>OpenAI API</code>
+      <br/><br/>
+      <a href="https://www.moedin-ia.com.br">moedin-ia.com.br</a> · <a href="https://github.com/oJoaoLucas/moedin-ia">repositório</a>
+    </td>
+  </tr>
+</table>
 
-**Jura Auto Center — site** · [repositório](https://github.com/oJoaoLucas/sitejuraautocenter)\
-Site institucional estático com páginas por serviço, SEO local e orçamento de pneu que abre o WhatsApp com a mensagem pronta. Troca de visual sozinho pela data: Black November, revisão de fim de ano no Natal, Ano Novo e volta das férias.\
-Next.js · React · TypeScript · Tailwind CSS · Motion · Cloudflare Pages · [juraautocenter.com.br](https://juraautocenter.com.br)
+---
 
-<a href="https://github.com/oJoaoLucas/sitejuraautocenter"><img src="https://raw.githubusercontent.com/oJoaoLucas/sitejuraautocenter/main/docs/vitrine/black-desktop.webp" alt="Site do Jura na Black November" width="49%" /></a> <a href="https://github.com/oJoaoLucas/sitejuraautocenter"><img src="https://raw.githubusercontent.com/oJoaoLucas/sitejuraautocenter/main/docs/vitrine/natal-desktop.webp" alt="Site do Jura no Natal" width="49%" /></a>
+### Outros projetos
 
-**Aplicativo de organização da vida em casal**\
-Agenda compartilhada, recados, treinos, finanças com divisão proporcional e metas, tarefas da casa, receitas e lista de mercado, viagens e listas de filmes e séries, com os módulos ligados entre si. Instalável no celular, com login por biometria, notificações push, tarefas agendadas e integração com o Home Assistant.\
-React · Vite (PWA) · Node.js · Supabase (PostgreSQL com RLS, pg_cron) · WebAuthn · Web Push
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>Jura Auto Center — sistema de gestão</h4>
+      Sistema próprio da oficina, em uso desde novembro de 2026 no lugar do ERP antigo: OS, orçamento, estoque,
+      clientes, caixa e relatórios. Mais de 18 mil OS migradas, NF-e e NFS-e Nacional emitidas pelo próprio sistema,
+      conferência das vendas da maquininha pela API da Rede, versão pra celular e iPad, painel em tempo real na TV,
+      servidor MCP só de leitura pra consultar com IA e mais de 750 testes automatizados.
+      <br/><br/>
+      <code>Next.js</code> <code>TypeScript</code> <code>Supabase</code> <code>Realtime</code> <code>Vercel</code> <code>MCP</code>
+      <br/><sub>repositório privado</sub>
+    </td>
+    <td width="50%" valign="top">
+      <h4>Jurinha — atendimento no WhatsApp</h4>
+      Bot de triagem no número oficial da oficina: entende texto, áudio, foto e PDF, coleta os dados do cliente e passa
+      pra equipe, sem nunca passar preço. Manda sozinho os lembretes de retorno de manutenção, com fila renovada toda
+      semana. Cada mudança é conferida contra 300 conversas reais antes de ir pro ar.
+      <br/><br/>
+      <code>Evolution API</code> <code>n8n</code> <code>Claude API</code> <code>Supabase</code> <code>Redis</code> <code>Docker</code>
+      <br/><sub>repositório privado</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>Elevadores com câmera e IA</h4>
+      Lê o vídeo do DVR da oficina, identifica se cada elevador está ocupado e qual é o carro, e atualiza o sistema
+      sozinho. Um banco de fotos local aprende com cada correção da equipe e reduz o uso da IA paga.
+      <br/><br/>
+      <code>Python</code> <code>RTSP/ffmpeg</code> <code>Claude API</code> <code>DINOv2</code>
+      <br/><sub>repositório privado</sub>
+    </td>
+    <td width="50%" valign="top">
+      <h4>Titans Araras</h4>
+      Gestão do time de vôlei: atletas, chamada, mensalidades, relatórios e inscrição online, com atualização em tempo
+      real e exportação em CSV, Excel e PDF.
+      <br/><br/>
+      <code>Next.js</code> <code>TypeScript</code> <code>shadcn/ui</code> <code>Supabase</code>
+      <br/><a href="https://voleititansararas.com.br">voleititansararas.com.br</a>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h4>App de organização da vida em casal</h4>
+      Agenda compartilhada, recados, treinos, finanças com divisão proporcional e metas, tarefas da casa, receitas e
+      lista de mercado, viagens e listas de filmes e séries, com os módulos ligados entre si. Instalável no celular, com
+      login por biometria, notificações push, tarefas agendadas e integração com o Home Assistant.
+      <br/><br/>
+      <code>React</code> <code>Vite (PWA)</code> <code>Node.js</code> <code>Supabase</code> <code>pg_cron</code> <code>WebAuthn</code> <code>Web Push</code>
+      <br/><sub>repositório privado</sub>
+    </td>
+  </tr>
+</table>
 
-**Titans Araras**\
-Gestão do time de vôlei Titans Araras: atletas, chamada, mensalidades, relatórios e inscrição online, com atualização em tempo real e exportação em CSV, Excel e PDF.\
-Next.js · React · TypeScript · Tailwind CSS · shadcn/ui · Supabase (Realtime) · [voleititansararas.com.br](https://voleititansararas.com.br)
+---
 
-**Moedin.IA**\
-Assistente financeiro pessoal: gastos registrados pelo WhatsApp em texto, áudio ou foto de comprovante e acompanhados num painel web. TCC desenvolvido em equipe. · [repositório](https://github.com/oJoaoLucas/moedin-ia-vercel)\
-Next.js · Supabase · n8n · Evolution API · Claude API · OpenAI API · [moedin-ia.com.br](https://moedin-ia.com.br)
+<div align="center">
 
-### Contato
+Araras, SP · Sistemas de Informação na FHO · Jura Auto Center
 
-[LinkedIn](https://www.linkedin.com/in/ojoaolucas0/)\
-joao.lucas.limax@gmail.com
+</div>
